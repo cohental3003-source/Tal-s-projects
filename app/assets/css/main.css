@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+@source "../../layers/base/components/**/*.vue";
+@source "../../layers/ui/components/**/*.vue";
